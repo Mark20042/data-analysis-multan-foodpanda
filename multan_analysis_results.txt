@@ -1,0 +1,81 @@
+======================================================================
+PREFERRED FAST FOOD CHAIN BY AGE DEMOGRAPHIC IN MULTAN
+Foodpanda Data Analysis
+======================================================================
+
+Total Orders in Dataset: 6000
+Total Orders in Multan: 1256
+
+Age Demographics in Multan: ['Adult', 'Senior', 'Teenager']
+
+======================================================================
+ANALYSIS BY AGE DEMOGRAPHIC
+======================================================================
+
+==================================================
+AGE GROUP: ADULT
+==================================================
+Total Orders: 389
+
+Preferred Fast Food Chain: Subway
+Number of Orders: 87 (22.4%)
+
+All Restaurant Rankings:
+  1. Subway: 87 orders (22.4%)
+  2. Pizza Hut: 86 orders (22.1%)
+  3. KFC: 78 orders (20.1%)
+  4. McDonald's: 72 orders (18.5%)
+  5. Burger King: 66 orders (17.0%)
+
+==================================================
+AGE GROUP: SENIOR
+==================================================
+Total Orders: 438
+
+Preferred Fast Food Chain: Pizza Hut
+Number of Orders: 96 (21.9%)
+
+All Restaurant Rankings:
+  1. Pizza Hut: 96 orders (21.9%)
+  2. Subway: 96 orders (21.9%)
+  3. Burger King: 88 orders (20.1%)
+  4. McDonald's: 81 orders (18.5%)
+  5. KFC: 77 orders (17.6%)
+
+==================================================
+AGE GROUP: TEENAGER
+==================================================
+Total Orders: 429
+
+Preferred Fast Food Chain: Subway
+Number of Orders: 102 (23.8%)
+
+All Restaurant Rankings:
+  1. Subway: 102 orders (23.8%)
+  2. KFC: 100 orders (23.3%)
+  3. McDonald's: 83 orders (19.3%)
+  4. Pizza Hut: 77 orders (17.9%)
+  5. Burger King: 67 orders (15.6%)
+
+======================================================================
+SUMMARY: TOP FAST FOOD CHAIN BY AGE IN MULTAN
+======================================================================
+
+Age Demographic      Preferred Chain      Orders     % of Group
+----------------------------------------------------------------------
+Adult                Subway               87         22.4%
+Senior               Pizza Hut            96         21.9%
+Teenager             Subway               102        23.8%
+
+======================================================================
+OVERALL RESTAURANT POPULARITY IN MULTAN
+======================================================================
+  1. Subway: 285 orders (22.7%)
+  2. Pizza Hut: 259 orders (20.6%)
+  3. KFC: 255 orders (20.3%)
+  4. McDonald's: 236 orders (18.8%)
+  5. Burger King: 221 orders (17.6%)
+
+======================================================================
+END OF ANALYSIS
+======================================================================
